@@ -4,7 +4,7 @@ Welcome to the Neognosis Workflow Tools wiki! See the side bar for documentation
 If you are looking for documentation on NeoTilemap or the Tilemap Builder, it will be written up here in the future but for now [you can read the original document here](https://docs.google.com/document/d/166W44Ow-MheTHnyUHAh98yyrvfIPuOLzklinTyGMoO0/edit?usp=sharing).
 
 # Installation
-**All Blender Addons are built for and rely on API additions in 3.0. They will not work in versions older the 3.0**
+**All Blender Addons are built for Blender 3.0 but should work with older versions, down to 2.8.**
 
 ## Download
 * Navigate to the repository: https://github.com/bigsnake09/Neognosis-Workflow-Tools
